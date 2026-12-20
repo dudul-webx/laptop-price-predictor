@@ -5,8 +5,12 @@ import math
 import pandas as pd
 
 # import the model
-pipe = pickle.load(open('pipe.pkl', 'rb'))
-df = pickle.load(open('df.pkl','rb'))
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+
+pipe = pickle.load(open(BASE_DIR / 'pipe.pkl', 'rb'))
+df = pickle.load(open(BASE_DIR / 'df.pkl', 'rb'))
 
 st.title("Laptop Predictor")
 
