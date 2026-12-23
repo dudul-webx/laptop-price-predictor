@@ -4,7 +4,7 @@ A Laptop Price Prediction System using Machine Learning and Python.
 
 ## Live Demo
 
-[Launch App](YOUR_STREAMLIT_APP_URL)
+[Launch App](https://your-app-name.streamlit.app)
 
 ## Features
 
